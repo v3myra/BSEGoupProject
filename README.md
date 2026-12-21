@@ -1,5 +1,5 @@
-# BSEGoupProject
-UMT LinkUp Website
+# UMT LINKUP WEBSITE
+BSE GROUP PROJECT
 
 Proejct Description:
 
