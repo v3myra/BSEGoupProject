@@ -1,7 +1,5 @@
 # UMT LINKUP WEBSITE
-BSE GROUP PROJECT
 
-Proejct Description:
 
 The UMT LinkUp Website is a proposed centralized platform designed to help students of Universiti Malaysia Terengganu (UMT) access information about university events and activities.
 
